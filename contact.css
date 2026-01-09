@@ -1,0 +1,112 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+}
+
+.about-hero {
+    position: relative;
+    padding: 150px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(rgba(0,64,113,0.85), rgba(0,64,113,0.85)), url('https://images.unsplash.com/photo-1486406146928-8b3edef1c60d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.about-hero-content h1 {
+    font-size: 3.8em;
+    margin-bottom: 20px;
+}
+
+.about-hero-content p:first-of-type {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.about-hero-content p:last-of-type {
+    font-size: 1.3em;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.office-card, .form-card, .hours-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin-bottom: 30px;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+
+.office-card.visible, .form-card.visible, .hours-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.office-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.contact-info i {
+    color: #0d6efd;
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+.form-control {
+    border: none;
+    border-bottom: 2px solid #ced4da;
+    border-radius: 0;
+    padding-left: 0;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+.btn-submit {
+    background: #0d6efd;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    transition: all 0.4s;
+}
+
+.btn-submit:hover {
+    background: #0a58ca;
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(13,110,253,0.3);
+}
+
+.map-section {
+    text-align: center;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .header-section h1 { 
+        font-size: 2.5rem; 
+    }
+}
+/* Responsive */
+@media (max-width: 992px) {
+    .division-card {
+        padding: 50px 30px;
+    }
+    
+    .key-services {
+        padding: 30px;
+    }
+    
+    .division-card h3 {
+        font-size: 2.1em;
+    }
+}

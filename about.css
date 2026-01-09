@@ -1,0 +1,372 @@
+/* Add these styles to your existing index.css */
+
+/* About Hero Banner */
+.about-hero {
+    position: relative;
+    padding: 150px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(rgba(0,64,113,0.85), rgba(0,64,113,0.85)), url('https://images.unsplash.com/photo-1486406146928-8b3edef1c60d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.about-hero-content h1 {
+    font-size: 3.8em;
+    margin-bottom: 20px;
+}
+
+.about-hero-content p:first-of-type {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.about-hero-content p:last-of-type {
+    font-size: 1.3em;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+/* Company Profile Section */
+.company-profile-section {
+    padding: 100px 20px;
+    background-color: #f8f9fa;
+}
+
+.profile-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.company-profile h2, .registration-details h2 {
+    font-size: 2.4em;
+    color: var(--primary);
+    margin-bottom: 30px;
+}
+
+.company-profile p {
+    font-size: 1.15em;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.registration-details {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,64,113,0.1);
+}
+
+.reg-item {
+    font-size: 1.1em;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.reg-item strong {
+    color: var(--primary);
+}
+
+/* Vision & Mission */
+.vision-mission-section {
+    padding: 120px 20px;
+    background-color: white;
+}
+
+.vm-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.vision-card, .mission-card {
+    background-color: #f8fbff;
+    padding: 60px 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,64,113,0.08);
+    text-align: center;
+    transition: all 0.6s ease;
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.vision-card.visible, .mission-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.vision-card:hover, .mission-card:hover {
+    transform: translateY(-20px);
+    box-shadow: 0 30px 60px rgba(0,64,113,0.2);
+}
+
+.icon-circle {
+    width: 90px;
+    height: 90px;
+    background-color: var(--accent);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 30px;
+    font-size: 2.2em;
+    box-shadow: 0 10px 25px rgba(102,178,255,0.4);
+}
+
+.vision-card h3, .mission-card h3 {
+    font-size: 2em;
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+.vision-card p, .mission-card p {
+    font-size: 1.15em;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Core Values */
+.core-values-section {
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #f8f9fa 0%, var(--light-bg) 100%);
+    text-align: center;
+}
+
+.core-values-section h2 {
+    font-size: 2.8em;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.values-subtitle {
+    font-size: 1.3em;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.values-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.value-card {
+    background-color: white;
+    padding: 50px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,64,113,0.1);
+    transition: all 0.6s ease;
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.value-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.value-card:hover {
+    transform: translateY(-25px) scale(1.05);
+    box-shadow: 0 30px 60px rgba(0,64,113,0.25);
+}
+
+.value-icon {
+    font-size: 3.5em;
+    color: var(--primary-light);
+    margin-bottom: 25px;
+    transition: all 0.4s ease;
+}
+
+.value-card:hover .value-icon {
+    color: var(--accent);
+    transform: scale(1.2) rotate(10deg);
+}
+
+.value-card h4 {
+    font-size: 1.6em;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.value-card p {
+    font-size: 1.1em;
+    color: #666;
+    line-height: 1.7;
+}
+
+/* Management Team */
+.management-team-section {
+    padding: 120px 20px;
+    background-color: white;
+    text-align: center;
+}
+
+.management-team-section h2 {
+    font-size: 2.8em;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.team-subtitle {
+    font-size: 1.3em;
+    color: #666;
+    margin-bottom: 60px;
+}
+
+.team-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.team-member {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.team-member.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.team-member:hover {
+    transform: translateY(-20px);
+}
+
+.member-photo {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 30px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 6px solid var(--accent);
+    box-shadow: 0 15px 40px rgba(0,64,113,0.3);
+    transition: all 0.6s ease;
+}
+
+.member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.member-initial {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2.5em;
+    font-weight: bold;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.team-member:hover .member-photo {
+    border-color: var(--primary-light);
+    box-shadow: 0 25px 60px rgba(0,64,113,0.4);
+}
+
+.team-member:hover img {
+    transform: scale(1.15);
+}
+
+.team-member:hover .member-initial {
+    opacity: 1;
+}
+
+.team-member h4 {
+    font-size: 1.5em;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.team-member .position {
+    font-size: 1.1em;
+    color: #666;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .profile-grid, .vm-grid, .values-grid, .team-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero h1 {
+        font-size: 2.8em;
+    }
+    
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Updated CSS - Add/Replace in index.css */
+
+/* About Hero - Reduced height */
+.about-hero {
+    padding: 100px 20px; /* Reduced from 150px */
+    min-height: 60vh; /* Shorter */
+}
+
+/* Vision & Mission Cards - Smaller + very light sky blue bg */
+.vision-card, .mission-card {
+    background-color: #f0f8ff; /* Very light sky blue (aliceblue variant) */
+    padding: 40px 30px; /* Smaller padding */
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.vision-card h3, .mission-card h3 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.vision-card p, .mission-card p {
+    font-size: 1.1em;
+}
+
+/* Management Team - Removed initials overlay since real photos */
+.member-photo {
+    border: 6px solid var(--accent);
+}
+
+.member-initial {
+    display: none; /* Hide initials since we have real photos */
+}
+
+.team-member:hover img {
+    transform: scale(1.1);
+}

@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Archive - TIC Archives</title>
+    <meta name="description" content="Tamil Information Centre - Committed to Human Rights and Community Development since 1983">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" 
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <link rel="stylesheet" href="./aboutus.css">
+      <link rel="stylesheet" href="./style.css">
+   
+     
+    <!-- Additional Styles for Carousel -->
+    <style>
+        /* Archive Hero Section Style */
+.archive-hero {
+    width: 100%; 
+    margin: 0 auto 0.5rem auto !important; /* reduces bottom margin */
+    
+    text-align: center;
+    display: flex;
+    padding: 1.5rem 1rem 1.5rem !important; /* reduce top & bottom padding */
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    /* Background & Border Style */
+    background: linear-gradient(to bottom, var(--card-bg) 0%, var(--primary-bg) 100%);
+    border: 1px solid rgba(0, 0, 0, 0.08); 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); 
+    border-radius: var(--border-radius); 
+}
+.archive-hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--accent-dark);
+    margin: 0 0 0.8rem 0;
+    letter-spacing: -1px;
+}
+
+.archive-hero p {
+    font-size: 1.2rem;
+    color: var(--accent-dark);
+    opacity: 0.85;
+    margin: 0;
+    max-width: 700px;
+}
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .carousel-inner img {
+            object-fit: cover;
+            height: 280px;
+            width: 100%;
+        }
+        .carousel-indicators [data-bs-target] {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+        }
+        .carousel-control-prev, .carousel-control-next {
+            width: 12%;
+            opacity: 0.7;
+        }
+        .carousel-control-prev-icon, .carousel-control-next-icon {
+            background-color: rgba(0,0,0,0.5);
+            border-radius: 50%;
+            padding: 20px;
+        }
+
+        .no-results-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.no-results-box {
+    background: #ffffff;
+    padding: 2rem 2.5rem;
+    border-radius: 14px;
+    text-align: center;
+    max-width: 380px;
+    width: 90%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.no-results-box h4 {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.no-results-box p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 1.25rem;
+}
+
+/* 1. Improved Hero Section for Mobile */
+    .archive-hero {
+        width: 100%; 
+        margin: 0 auto 1rem auto !important;
+        text-align: center;
+        padding: 2.5rem 1rem !important; /* Balanced padding */
+        background: linear-gradient(to bottom, var(--card-bg) 0%, var(--primary-bg) 100%);
+        border: 1px solid rgba(0, 0, 0, 0.08); 
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); 
+        border-radius: var(--border-radius); 
+    }
+
+    @media (max-width: 576px) {
+        .archive-hero h1 { font-size: 2rem; }
+        .archive-hero p { font-size: 1rem; }
+        .search-section .card { padding: 1.5rem !important; }
+    }
+
+    /* 2. Responsive Card Image Handling */
+    .collection-card .card-img-top {
+        height: 200px; /* Consistent height */
+        object-fit: cover;
+        width: 100%;
+    }
+
+    /* 3. Touch-Friendly Buttons and Cards */
+    .card {
+        transition: transform 0.2s ease;
+        border: 1px solid #eee !important;
+        margin-bottom: 10px;
+    }
+    
+    .btn-sm {
+        padding: 0.5rem 1.2rem;
+        font-size: 0.85rem;
+    }
+
+    /* 4. Fix for Row Spacing on Mobile */
+    .collection-section {
+        margin-bottom: 3rem !important;
+    }
+
+    /* 5. Filter Dropdown Spacing */
+    @media (max-width: 768px) {
+        .filter-select {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+    }
+
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header role="banner">
+        <div class="header-container">
+            <div class="header-main">
+                <!-- Logo -->
+                <a href="./index.html" class="logo" aria-label="TIC Archives Home">
+                    <img src="./image/newlogo.jpeg"  alt="TIC Archives Logo" width="80" height="80">
+                    <div class="logo-text">
+                        <span class="ta">The TIC Archives</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="main-nav" role="navigation" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+
+                        <li class="dropdown-parent">
+                            <a href="./about.html" aria-haspopup="true">About</a>
+                            <div class="dropdown" role="menu">
+                                <a href="./about.html" role="menuitem">About Us</a>
+                                <a href="./news.html" role="menuitem">News</a>
+                                <a href="./support us.html" role="menuitem">Support Us</a>
+                            </div>
+                        </li>
+
+                        <li class="dropdown-parent">
+                            <a href="./archive.html" aria-haspopup="true">Archive Centre</a>
+                            <div class="dropdown" role="menu">
+                                <a href="./carchive.html" role="menuitem">Collection</a>
+                                <a href="./archive.html" role="menuitem">Online Catalogue</a>
+                                <a href="./archive.html" role="menuitem">Google Arts & Heritage</a>
+                            </div>
+                        </li>
+
+                        <li class="dropdown-parent">
+                            <a href="./ToL.html" aria-haspopup="true">Exhibition & Heritage</a>
+                            <div class="dropdown" role="menu">
+                                <a href="./ToL.html" role="menuitem">ToL Exhibition</a>
+                                <a href="./Heritage Centre.html" role="menuitem">Heritage Centre</a>
+                                <a href="./guide.html" role="menuitem">Subject Guides</a>
+                                <a href="./historical-timeline.html" role="menuitem">Historical Timeline</a>
+                                <a href="./workshop.html" role="menuitem">Learning Workshops</a>
+                            </div>
+                        </li>
+
+                        <li class="dropdown-parent">
+                            <a href="#" aria-haspopup="true">What's On</a>
+                            <div class="dropdown" role="menu">
+                                <a href="./project.html" role="menuitem">Latest Events</a>
+                                <a href="./project.html" role="menuitem">Projects & Programs</a>
+                                <a href="./collaborate.html" role="menuitem">Collaborate</a>
+                            </div>
+                        </li>
+
+                        <li class="dropdown-parent">
+                            <a href="./member.html" aria-haspopup="true">Join</a>
+                            <div class="dropdown" role="menu">
+                                <a href="./member.html" role="menuitem">Membership</a>
+                                <a href="https://www.paypal.com/donate" role="menuitem">Donate</a>
+                            </div>
+                        </li>
+
+                        <li><a href="./publication.html">Shop</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobileNavOffcanvas">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Offcanvas -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+    <div class="mobile-nav-offcanvas" id="mobileNavOffcanvas" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <div class="mobile-nav-header">
+            <span style="font-weight: 700; color: var(--accent-dark);">Menu</span>
+            <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close mobile menu">✕</button>
+        </div>
+        <nav class="mobile-nav-menu" role="navigation" aria-label="Mobile navigation">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+
+                <li class="mobile-dropdown-parent">
+                    <a href="./about.html" class="mobile-dropdown-toggle" data-target="mobile-about-dropdown" aria-expanded="false">
+                        About <span class="arrow">▼</span>
+                    </a>
+                    <ul id="mobile-about-dropdown" class="mobile-dropdown-content">
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./news.html">News</a></li>
+                        <li><a href="./support us.html">Support Us</a></li>
+                    </ul>
+                </li>
+
+                <li class="mobile-dropdown-parent">
+                    <a href="./archive.html" class="mobile-dropdown-toggle" data-target="mobile-archive-dropdown" aria-expanded="false">
+                        Archive Centre <span class="arrow">▼</span>
+                    </a>
+                    <ul id="mobile-archive-dropdown" class="mobile-dropdown-content">
+                        <li><a href="./archive.html">Collection</a></li>
+                        <li><a href="./archive.html">Online Catalogue</a></li>
+                        <li><a href="./archive.html">Google Arts & Heritage</a></li>
+                    </ul>
+                </li>
+
+                <li class="mobile-dropdown-parent">
+                    <a href="./ToL.html" class="mobile-dropdown-toggle" data-target="mobile-exhibition-dropdown" aria-expanded="false">
+                        Exhibition & Heritage <span class="arrow">▼</span>
+                    </a>
+                    <ul id="mobile-exhibition-dropdown" class="mobile-dropdown-content">
+                        <li><a href="./ToL.html">ToL Exhibition</a></li>
+                        <li><a href="./Heritage Centre.html">Heritage Centre</a></li>
+                        <li><a href="./guide.html">Subject Guides</a></li>
+                        <li><a href="./historical-timeline.html">Historical Timeline</a></li>
+                        <li><a href="./workshop.html">Learning Workshops</a></li>
+                    </ul>
+                </li>
+
+                <li class="mobile-dropdown-parent">
+                    <a href="#" class="mobile-dropdown-toggle" data-target="mobile-whatson-dropdown" aria-expanded="false">
+                        What's On <span class="arrow">▼</span>
+                    </a>
+                    <ul id="mobile-whatson-dropdown" class="mobile-dropdown-content">
+                        <li><a href="./event.html">Latest Events</a></li>
+                        <li><a href="./project.html">Projects & Programs</a></li>
+                        <li><a href="./collaborate.html">Collaborate</a></li>
+                    </ul>
+                </li>
+
+                <li class="mobile-dropdown-parent">
+                    <a href="./member.html" class="mobile-dropdown-toggle" data-target="mobile-join-dropdown" aria-expanded="false">
+                        Join <span class="arrow">▼</span>
+                    </a>
+                    <ul id="mobile-join-dropdown" class="mobile-dropdown-content">
+                        <li><a href="./member.html">Membership</a></li>
+                        <li><a href="https://www.paypal.com/donate">Donate</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="./publication.html">Shop</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+<style>
+    .carousel {
+        background-color: #f0f0f0; /* Image load aagatha pothu intha color kaattum */
+        min-height: 160px;
+        border-radius: 8px 8px 0 0;
+        overflow: hidden;
+    }
+    .carousel-item img {
+        height: 160px; /* Card size kuraikkappattu irukkirathu */
+        width: 100%;
+        object-fit: cover;
+    }
+    .carousel-indicators [data-bs-target] {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background-color: #000;
+    }
+    .card {
+        transition: transform 0.2s;
+        border: 1px solid #ddd !important;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+    }
+    .card-title-text {
+        font-size: 0.95rem;
+        font-weight: 700;
+        margin-top: 5px;
+    }
+    .card-desc-text {
+        font-size: 0.8rem;
+        color: #666;
+    }
+    .collection-section h2.text-primary {
+    color: #0f2540 !important;
+}
+
+</style>
+
+<main class="container my-5 py-4">
+
+    <!-- Hero Section -->
+    <section class="archive-hero text-center mb-5">
+        <h1>Archive Centre Collection</h1>
+        <p>Explore curated guides on Tamil heritage topics</p>
+    </section>
+
+    <!-- Search / Filters Section -->
+    <section class="search-section mb-5">
+        <div class="card shadow border-0 p-4 p-md-5" style="border-radius: 15px; background: #f6ece0;">
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="input-group input-group-lg shadow-sm">
+                        <span class="input-group-text bg-white border-end-0"><i class="fas fa-search text-primary"></i></span>
+                        <input type="text" class="form-control border-start-0 ps-0" id="searchInput" placeholder="Search by title, keyword or description...">
+                    </div>
+                </div>
+            </div>
+            <div class="row g-3 justify-content-center">
+                <div class="col-6 col-md-4">
+                    <label class="small fw-bold mb-1 text-secondary"><i class="fas fa-filter me-1"></i> Category</label>
+                    <select class="form-select filter-select shadow-sm" id="typeFilter">
+                        <option value="">All Types</option>
+                        <option value="documents">Documents</option>
+                        <option value="photographs">Photographs</option>
+                        <option value="manuscripts">Manuscripts</option>
+                        <option value="maps">Maps</option>
+                    </select>
+                </div>
+                <div class="col-6 col-md-4">
+                    <label class="small fw-bold mb-1 text-secondary"><i class="fas fa-calendar-alt me-1"></i> Era</label>
+                    <select class="form-select filter-select shadow-sm" id="yearFilter">
+                        <option value="">All Years</option>
+                        <option value="1700-1900">1700-1900</option>
+                        <option value="1900-1950">1900-1950</option>
+                        <option value="1950-2000">1950-2000</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-4">
+                    <label class="small fw-bold mb-1 text-secondary"><i class="fas fa-tags me-1"></i> Topic</label>
+                    <select class="form-select filter-select shadow-sm" id="topicFilter">
+                        <option value="">All Topics</option>
+                        <option value="history">History</option>
+                        <option value="culture">Culture</option>
+                        <option value="politics">Politics</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Grid -->
+    <div id="collectionGrid" class="row g-4">
+        <div id="collectionsContainer">
+
+            <!-- Featured Collections -->
+            <section class="collection-section mb-5">
+                <h2 class="h3 fw-bold mb-4 text-primary text-center">Featured Collections</h2>
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="documents" data-year="1900-1950" data-topic="history">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://d1sxy7l4fhu207.cloudfront.net/uploads/production/1812/conversions/BOA_TEIC_Volume8_1632393273-800x600.jpg" class="card-img-top" alt="Colonial Era Records">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Documents</span>
+                                <h5 class="card-title fw-bold">Colonial Era Records</h5>
+                                <p class="card-text text-muted small flex-grow-1">British colonial administrative documents (1796-1948).</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="photographs" data-year="1950-1980" data-topic="culture">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3655869134452631" class="card-img-top" alt="Jaffna Through Decades">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Photographs</span>
+                                <h5 class="card-title fw-bold">Jaffna Through Decades</h5>
+                                <p class="card-text text-muted small flex-grow-1">Rare historical photographs capturing daily life (1920-1980).</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="manuscripts" data-year="1900-1950" data-topic="literature">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/Odia_palm_leaf_manuscript.JPG" class="card-img-top" alt="Ancient Palm Leaf">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Manuscripts</span>
+                                <h5 class="card-title fw-bold">Ancient Palm Leaf</h5>
+                                <p class="card-text text-muted small flex-grow-1">Preserved ola leaf manuscripts with classical Tamil literature.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="documents" data-year="1980-2000" data-topic="culture">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://www.tamilguardian.com/sites/default/files/Image/pictures/2019/Diaspora/UK/190521%20TIC%20TFL%20event/190521%20TIC%20TFL%20event4.jpeg" class="card-img-top" alt="Cultural Artifacts">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Heritage</span>
+                                <h5 class="card-title fw-bold">Cultural Artifacts</h5>
+                                <p class="card-text text-muted small flex-grow-1">Digital documentation of traditional tools and heritage items.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Historical Documents -->
+            <section class="collection-section mb-5">
+                <h2 class="h3 fw-bold mb-4 text-primary text-center">Historical Documents</h2>
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="documents">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://dhjg5nm5426ht.cloudfront.net/collection-thumbnails/_800x418_fit_center-center_82_none_ns/east-india-company-thumbnail.jpg?v=1759999695" class="card-img-top" alt="Legislative Minutes">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Documents</span>
+                                <h5 class="card-title fw-bold">Legislative Minutes</h5>
+                                <p class="card-text text-muted small flex-grow-1">Original proceedings from the Ceylon Legislative Council (1833-1931).</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="publications">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=10227326672487834" class="card-img-top" alt="Tamil Periodicals">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Publications</span>
+                                <h5 class="card-title fw-bold">Tamil Periodicals</h5>
+                                <p class="card-text text-muted small flex-grow-1">Early 20th-century Tamil newspapers and magazines archive.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="correspondence">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://www.oldfonts.com/antiquepenman/wp-content/uploads/2015/12/DadLetters_envelope-1024x588.jpg" class="card-img-top" alt="Leaders' Letters">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Correspondence</span>
+                                <h5 class="card-title fw-bold">Leaders' Letters</h5>
+                                <p class="card-text text-muted small flex-grow-1">Personal letters of Tamil political leaders (1940-1960).</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="documents">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://dhjg5nm5426ht.cloudfront.net/masthead/_masthead/India-Raj-and-Empire_masthead.jpg?v=1760001612" class="card-img-top" alt="Historical Census">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Reports</span>
+                                <h5 class="card-title fw-bold">Historical Census</h5>
+                                <p class="card-text text-muted small flex-grow-1">Population data and census reports from the 19th century.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Visual Archives -->
+            <section class="collection-section mb-5">
+                <h2 class="h3 fw-bold mb-4 text-primary text-center">Visual Archives</h2>
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="photographs">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://c8.alamy.com/comp/2T24PDD/hindu-temple-festival-in-srilanka-tamil-cultural-event-for-famous-festival-tamils-peoples-2T24PDD.jpg" class="card-img-top" alt="Festival Photos">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Photographs</span>
+                                <h5 class="card-title fw-bold">Festival Photos</h5>
+                                <p class="card-text text-muted small flex-grow-1">Images of Tamil Hindu festivals and temple celebrations.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="photographs">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/Nallur_Kandasamy_front_entrance.jpg" class="card-img-top" alt="Temple Survey">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Architecture</span>
+                                <h5 class="card-title fw-bold">Temple Survey</h5>
+                                <p class="card-text text-muted small flex-grow-1">Photographic survey of Hindu temples in Northern provinces.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="photographs">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3574817195416081065" class="card-img-top" alt="Notable Figures">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Portraits</span>
+                                <h5 class="card-title fw-bold">Notable Figures</h5>
+                                <p class="card-text text-muted small flex-grow-1">Portraits of prominent Tamil scholars and community leaders.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="photographs">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3047176209028949343" class="card-img-top" alt="Vintage Street Views">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Vintage</span>
+                                <h5 class="card-title fw-bold">Vintage Street Views</h5>
+                                <p class="card-text text-muted small flex-grow-1">Daily life scenes from Batticaloa and Jaffna markets (1950s).</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Special Collections -->
+            <section class="collection-section mb-5">
+                <h2 class="h3 fw-bold mb-4 text-primary text-center">Special Collections</h2>
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="maps">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://sanderusmaps.com/assets/WEBP/m09278.webp" class="card-img-top" alt="Historical Maps">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Maps</span>
+                                <h5 class="card-title fw-bold">Historical Maps</h5>
+                                <p class="card-text text-muted small flex-grow-1">Rare cartography depicting Tamil regions and Ceylon.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="audio">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/25815/files/2023/10/RSLocalFile-85E7B9CA-200F-4E02-A5F7-A7054B8C098E.png" class="card-img-top" alt="Oral Histories">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Audio/Video</span>
+                                <h5 class="card-title fw-bold">Oral Histories</h5>
+                                <p class="card-text text-muted small flex-grow-1">Recorded interviews with elders sharing heritage memories.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 collection-card" data-type="manuscripts">
+                        <div class="card h-100 border-0 shadow-sm text-center">
+                            <img src="https://i.ytimg.com/vi/Q72KDDMnjp4/maxresdefault.jpg" class="card-img-top" alt="Modern Authors">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-danger mb-3 mx-auto">Literature</span>
+                                <h5 class="card-title fw-bold">Modern Authors</h5>
+                                <p class="card-text text-muted small flex-grow-1">Handwritten works by modern Sri Lankan Tamil writers.</p>
+                                <a href="#" class="btn btn-dark btn-sm mt-auto mx-auto">View Collection</a>
+                            </div>
+                        </div>
+                    </div>
+
+                 
+                        </div></div></div></section></div></div></main>
+                        
+                        <div id="noResultsPopup" class="no-results-overlay d-none">
+    <div class="no-results-box">
+        <h4>No results found</h4>
+        <p>Try changing your search keywords or filters.</p>
+        <button id="clearFiltersBtn" class="btn btn-dark btn-sm">
+            Clear filters
+        </button>
+    </div>
+</div>
+
+    <!-- footer  -->
+   <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+  
+        <!-- PayPal Donate Button -->
+   
+
+    <!-- Existing Footer Content -->
+    <h3>Tamil News</h3>
+    <p style="color: #ccc; font-size: 0.9rem;">
+        Your trusted source for Tamil community news, culture, and heritage updates from Sri Lanka and around the world.
+    </p>
+    <p style="color: #999; font-size: 0.85rem; margin-top: 1rem;">
+        © Tamil Information Centre • Est. 1983
+    </p>
+     <div style="margin-bottom: 1.2rem;">
+        <form action="https://www.paypal.com/donate" method="post" target="_blank">
+            <input type="hidden" name="hosted_button_id" value=""> 
+            <button type="submit" 
+                style="
+                    background-color:#0070ba;
+                    color:white;
+                    padding:10px 18px;
+                    border:none;
+                    border-radius:6px;
+                    cursor:pointer;
+                    font-size:0.95rem;
+                    font-weight:600;
+                    display:inline-flex;
+                    align-items:center;
+                    gap:8px;
+                "
+            >
+                <img src="https://www.paypalobjects.com/webstatic/icon/pp258.png" 
+                     alt="PayPal" 
+                     style="height:18px;">
+                Donate with PayPal
+            </button>
+        </form>
+    </div>
+</div>
+
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#publications">Publications</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#heritage">Heritage</a></li>
+            <li><a href="#">Culture</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#shop">Shop</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+     <div class="footer-bottom">
+         <p> ©Tamil Information Centre TIC Archives || 2025 All rights reserved</p>
+        
+</div>
+
+    </div>
+  </footer>
+<!-- footer  -->
+    <!-- Bootstrap Bundle JS (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Mobile Menu & Other Scripts -->
+    <script>
+        // Mobile Menu Functionality
+    
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const searchInput = document.getElementById('searchInput');
+    const typeFilter  = document.getElementById('typeFilter');
+    const yearFilter  = document.getElementById('yearFilter');
+    const topicFilter = document.getElementById('topicFilter');
+
+    const cards    = document.querySelectorAll('.collection-card');
+    const sections = document.querySelectorAll('.collection-section');
+    const popup    = document.getElementById('noResultsPopup');
+    const clearBtn = document.getElementById('clearFiltersBtn');
+
+    function filterCollections() {
+        const query = searchInput.value.toLowerCase().trim();
+        const type  = typeFilter.value;
+        const year  = yearFilter.value;
+        const topic = topicFilter.value;
+
+        let visibleCount = 0;
+
+        cards.forEach(card => {
+            const title = card.querySelector('.card-title')?.innerText.toLowerCase() || '';
+            const desc  = card.querySelector('.card-text')?.innerText.toLowerCase() || '';
+
+            const cType  = card.dataset.type  || '';
+            const cYear  = card.dataset.year  || '';
+            const cTopic = card.dataset.topic || '';
+
+            const match =
+                (title.includes(query) || desc.includes(query)) &&
+                (!type  || cType  === type) &&
+                (!year  || cYear  === year) &&
+                (!topic || cTopic === topic);
+
+            if (match) {
+                card.classList.remove('d-none');
+                visibleCount++;
+            } else {
+                card.classList.add('d-none');
+            }
+        });
+
+        if (visibleCount === 0) {
+            sections.forEach(sec => sec.classList.add('d-none'));
+            popup.classList.remove('d-none');
+        } else {
+            sections.forEach(sec => sec.classList.remove('d-none'));
+            popup.classList.add('d-none');
+        }
+    }
+
+    // Event bindings
+    searchInput.addEventListener('input', filterCollections);
+    typeFilter.addEventListener('change', filterCollections);
+    yearFilter.addEventListener('change', filterCollections);
+    topicFilter.addEventListener('change', filterCollections);
+
+    clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        typeFilter.value  = '';
+        yearFilter.value  = '';
+        topicFilter.value = '';
+        filterCollections();
+    });
+
+    // Close popup on ESC key
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !popup.classList.contains('d-none')) {
+            popup.classList.add('d-none');       // Hide popup
+            sections.forEach(sec => sec.classList.remove('d-none')); // Show sections again
+        }
+    });
+
+});
+</script>
+
+</body>
+</html>
